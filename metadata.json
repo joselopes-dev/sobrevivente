@@ -1,0 +1,6 @@
+{
+  "name": "Ecos da Mata — O Sobrevivente",
+  "description": "Jogo 3D cinematográfico de sobrevivência e aventura na Floresta Amazônica com campanha de 10 fases, animais com IA, lendas brasileiras, fabricação e resgate.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
